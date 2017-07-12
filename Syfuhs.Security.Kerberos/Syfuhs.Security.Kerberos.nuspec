@@ -10,7 +10,7 @@
     <projectUrl>https://github.com/SteveSyfuhs/Kerberos.NET</projectUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <description>A Managed Code validator for Kerberos tickets</description>
-    <releaseNotes>It's the first release.</releaseNotes>
+    <releaseNotes>Fixed PAC decoder to properly handle SIDs that are actually RIDs.</releaseNotes>
     <copyright>Copyright 2017</copyright>
     <tags>security kerberos</tags>
   </metadata>
